@@ -30,10 +30,36 @@ Our work involves applying computing, data analysis, and software development to
 
 The SEE-Insight team contributes to a variety of projects, including:
 
-- Scientific image analysis and automated data processing
-- Research software development and computational tools
-- Machine learning and data-driven research
-- Software tools that support research workflows
+<table align="center">
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://api.iconify.design/lucide/scan-eye.svg?color=%2340A050" width="48" alt="">
+      <br><br>
+      <strong>Scientific image analysis and automated data processing</strong>
+      <br>
+    </td>
+    <td width="50%" align="center">
+      <img src="https://api.iconify.design/lucide/code-xml.svg?color=%2340A050" width="48" alt="">
+      <br><br>
+      <strong>Research software development and computational tools</strong>
+      <br>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://api.iconify.design/lucide/brain-circuit.svg?color=%2340A050" width="48" alt="">
+      <br><br>
+      <strong>Machine learning and data-driven research</strong>
+      <br>
+    </td>
+    <td width="50%" align="center">
+      <img src="https://api.iconify.design/lucide/workflow.svg?color=%2340A050" width="48" alt="">
+      <br><br>
+      <strong>Software tools that support research workflows</strong>
+      <br>
+    </td>
+  </tr>
+</table>
 
 Projects vary in scope and focus, giving our team opportunities to explore different areas of research.
 
