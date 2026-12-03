@@ -73,6 +73,9 @@ Explore our GitHub repositories to learn more about the projects being developed
   <a href="https://github.com/orgs/see-insight/repositories">
     <img src="https://img.shields.io/badge/Explore_Our_Repositories-18453B?style=for-the-badge&logo=github&logoColor=white" alt="Explore Our Repositories">
   </a>
+  <a href="https://see-insight.github.io/">
+    <img src="https://img.shields.io/badge/Visit_Our_Website-40A050?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Our Website">
+  </a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=40A050&height=100&section=footer" width="100%">
