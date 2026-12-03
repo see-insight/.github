@@ -1,10 +1,30 @@
-# SEE-Insight
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="art/header-dark.svg">
+    <img alt="SEE-Insight" src="art/header-light.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=4500&pause=0&color=40A050&center=true&vCenter=true&width=650&lines=Scientific+Computing;Research+Software+Development;Machine+Learning+%26+Data+Analysis;Open-Source+Collaboration" alt="Research Areas">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Michigan_State_University-18453B?style=for-the-badge" alt="Michigan State University">
+  <img src="https://img.shields.io/badge/Scientific_Research-40A050?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Scientific Research">
+  <img src="https://img.shields.io/badge/Open_Source-24292E?style=for-the-badge&logo=github&logoColor=white" alt="Open Source">
+</p>
+
+---
 
 ## About Us
 
-SEE-Insight is a research group at Michigan State University that develops computational tools to speed up scientific discovery. 
+SEE-Insight is a research group at Michigan State University that develops computational tools to speed up scientific discovery.
 
 Our work involves applying computing, data analysis, and software development to research problems across different disciplines. The team collaborates with researchers, develop technical skills, and contribute to projects that support ongoing research.
+
+---
 
 ## Our Projects
 
@@ -17,6 +37,16 @@ The SEE-Insight team contributes to a variety of projects, including:
 
 Projects vary in scope and focus, giving our team opportunities to explore different areas of research.
 
+---
+
 ## Learn More
 
 Explore our GitHub repositories to learn more about the projects being developed by SEE-Insight researchers.
+
+<p align="center">
+  <a href="https://github.com/orgs/see-insight/repositories">
+    <img src="https://img.shields.io/badge/Explore_Our_Repositories-18453B?style=for-the-badge&logo=github&logoColor=white" alt="Explore Our Repositories">
+  </a>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=40A050&height=100&section=footer" width="100%">
