@@ -22,7 +22,7 @@
 
 SEE-Insight is a research group at Michigan State University that develops computational tools to speed up scientific discovery.
 
-Our work involves applying computing, data analysis, and software development to research problems across different disciplines. The team collaborates with researchers, develop technical skills, and contribute to projects that support ongoing research.
+Our work involves applying computing, data analysis, and software development to research problems across different disciplines. The team collaborates with researchers, develops technical skills, and contributes to projects that support ongoing research.
 
 ---
 
